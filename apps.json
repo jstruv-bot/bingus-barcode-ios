@@ -1,0 +1,40 @@
+{
+  "name": "bingus barcode",
+  "subtitle": "Unofficial UCR SRC gym barcode & live counts",
+  "description": "Official AltStore / SideStore source for bingus barcode on iOS. Not affiliated with UC Riverside or Innosoft.",
+  "iconURL": "https://jstruv-bot.github.io/bingus-barcode-ios/icon.png",
+  "website": "https://jstruv-bot.github.io/bingus-barcode-ios/",
+  "tintColor": "#003DA5",
+  "sourceURL": "https://jstruv-bot.github.io/bingus-barcode-ios/apps.json",
+  "featuredApps": [
+    "com.bingus.barcode"
+  ],
+  "apps": [
+    {
+      "name": "bingus barcode",
+      "bundleIdentifier": "com.bingus.barcode",
+      "developerName": "bingus barcode",
+      "subtitle": "Unofficial UCR SRC gym barcode & live counts",
+      "localizedDescription": "Unofficial UCR Recreation (SRC) gym-entry barcode and live facility counts. Sign in once with your UCR NetID to display your live, rotating Code 128 entry barcode, check how busy Weights, Cardio, Climbing, and Pool are right now, view typical busy hours, and track your local gym visit streak.\n\nIndependent app \u2014 not affiliated with UC Riverside or Innosoft. No developer servers; credentials and visit history stay on your device.",
+      "iconURL": "https://jstruv-bot.github.io/bingus-barcode-ios/icon.png",
+      "tintColor": "#003DA5",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "2",
+          "date": "2026-12-10T04:13:45Z",
+          "localizedDescription": "Live SRC facility counts ('How busy?'), 60-day busy-hours chart with bundled baseline, local Gym visits streak log, Dynamic Type support, and continuous barcode auto-refresh.",
+          "downloadURL": "https://github.com/jstruv-bot/bingus-barcode-ios/releases/download/v1.7.0/BingusBarcode-1.7.0.ipa",
+          "size": 2137217,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
